@@ -117,7 +117,7 @@ Feel free to fork this repository, open issues, or submit pull requests to impro
 
 ### License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the [MIT + No Capture License (MITNC-1.1)](LICENSE) - see the [LICENSE](LICENSE) file for details.
 
 
 
